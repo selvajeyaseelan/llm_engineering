@@ -1,0 +1,1 @@
+Add .env file containing "OPENAI_API_KEY = *****"
